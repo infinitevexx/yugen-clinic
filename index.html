@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="YŪGEN — a contemporary aesthetic clinic inspired by Japanese precision and innovation. A front-end portfolio project.">
+    <meta name="robots" content="index, follow">
+
+    <meta name="theme-color" content="#ffffff">
+
+    <meta property="og:title" content="YŪGEN | Aesthetic Clinic">
+
+    <meta property="og:description" content="Japanese precision. Advanced technology. Individual care.">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:image" content="images/hero.png">
+    <title>YŪGEN | Aesthetic Clinic</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="#Home" class="logo">
+            <span class="logo-jp">幽玄</span>
+            <span class="logo-name">YŪGEN</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#Home">Home</a>
+            <a href="#Treatments">Treatments</a>
+            <a href="#Specialists">Specialists</a>
+            <a href="#Prices">Prices</a>
+            <a href="#About">About</a>
+
+        </nav>
+
+        <button class="booking-btn" id="bookingBtn">
+            Book a consultation
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <section class="hero" id="Home">
+        <div class="hero-content">
+            <span class="hero-label">01 / AESTHETIC MEDICINE</span>
+
+            <h1>The Future of<br>Aesthetics.</h1>
+
+            <p>Japanese precision. Advanced technology.
+                Individual care.</p>
+
+            <button class="hero-btn" id="exploreBtn">
+                Explore treatments
+            </button>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/hero.png" alt="Yugen aesthetic beauty concept">
+        </div>
+    </section>
+
+    <section class="treatments" id="Treatments">
+        <div class="section-heading">
+            <span class="section-label">
+                02 / OUR EXPERTISE
+            </span>
+
+            <h2>Advanced Treatments.</h2>
+
+            <p>Personalized aesthetic solutions,
+                guided by science and precision.</p>
+        </div>
+
+        <div class="treatments-grid" id="treatmentsGrid">
+        </div>
+    </section>
+
+    <section class="specialists" id="Specialists">
+        <div class="section-heading">
+            <span class="section-label">
+                03 / OUR SPECIALISTS
+            </span>
+
+            <h2>Precision. Expertise. Care.</h2>
+
+            <p>Meet the specialists behind YŪGEN.</p>
+        </div>
+
+        <div class="specialists-grid" id="specialistsGrid">
+        </div>
+    </section>
+
+    <section class="prices" id="Prices">
+
+        <div class="section-heading">
+            <span class="section-label">
+                04 / TREATMENT PRICING
+            </span>
+
+            <h2>Transparent Pricing.</h2>
+
+            <p>Individual treatments. Clear pricing.
+                No hidden costs.</p>
+        </div>
+
+        <div class="price-filters" id="priceFilters">
+            <button class="price-filter active" data-category="all">
+                All treatments
+            </button>
+
+            <button class="price-filter" data-category="surgery">
+                Surgery
+            </button>
+
+            <button class="price-filter" data-category="skin">
+                Skin & Aesthetics
+            </button>
+
+            <button class="price-filter" data-category="laser">
+                Laser & Electrolysis
+            </button>
+
+            <button class="price-filter" data-category="care">
+                Face & Body
+            </button>
+        </div>
+
+        <div class="prices-list" id="pricesList">
+        </div>
+
+        <p class="price-note">
+            Illustrative pricing for this demonstration website.
+        </p>
+    </section>
+    <section class="about" id="About">
+
+        <div class="about-content">
+
+            <span class="section-label">
+                05 / ABOUT YŪGEN
+            </span>
+
+            <h2>The Art of Refined Beauty.</h2>
+
+            <p>
+                At YŪGEN, we believe aesthetic medicine
+                is a balance between science, precision
+                and individuality.
+            </p>
+
+            <p>
+                Inspired by Japanese philosophy, our
+                approach combines modern technology
+                with personalized care and respect
+                for natural beauty.
+            </p>
+
+            <span class="about-signature">
+                幽玄 — Beauty beyond the visible.
+            </span>
+
+        </div>
+
+        <div class="about-image">
+            <img src="images/clinic.png" alt="YŪGEN clinic interior">
+        </div>
+
+    </section>
+
+    <section class="faq" id="FAQ">
+
+        <span class="section-label">
+            06 / FREQUENTLY ASKED QUESTIONS
+        </span>
+
+        <h2>Everything You Need to Know.</h2>
+
+        <div class="faq-list">
+
+            <details class="faq-item">
+                <summary>How do I book a consultation?</summary>
+                <p>You can request a consultation through our online booking system.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Do I need a consultation before treatment?</summary>
+                <p>A consultation helps determine which treatment is suitable for your individual needs.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Are treatment results permanent?</summary>
+                <p>Results vary depending on the treatment and individual factors.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>How long does recovery take?</summary>
+                <p>Recovery time depends on the selected procedure.</p>
+            </details>
+
+            <details class="faq-item">
+                <summary>Can I cancel my appointment?</summary>
+                <p>Please contact the clinic to discuss cancellation or rescheduling.</p>
+            </details>
+
+        </div>
+
+
+    </section>
+
+    <section class="location" id="Location">
+
+        <span class="section-label">
+            07 / VISIT YŪGEN
+        </span>
+
+        <h2>Find Your Moment of Balance.</h2>
+
+        <div class="location-grid">
+
+            <div class="location-info">
+
+                <h3>YŪGEN Aesthetic Clinic</h3>
+
+                <p>Ginza, Chuo City</p>
+                <p>Tokyo, Japan</p>
+
+                <h3>Opening Hours</h3>
+                <p>Monday – Friday</p>
+                <p>09:00 – 18:00</p>
+
+                <h3>Contact</h3>
+                <p>contact@yugen.example</p>
+
+                <p class="location-note">
+                    Concept clinic · Demonstration location
+                </p>
+
+            </div>
+
+            <div class="location-map">
+
+                <iframe src="https://maps.google.com/maps?q=Ginza,Tokyo,Japan&z=13&output=embed"
+                    title="Ginza, Tokyo, Japan" loading="lazy">
+                </iframe>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <h2>幽玄 YŪGEN</h2>
+                <p>Beauty beyond the visible.</p>
+            </div>
+
+            <div class="footer-links">
+                <h3>Explore</h3>
+                <a href="#Home">Home</a>
+                <a href="#Treatments">Treatments</a>
+                <a href="#Specialists">Specialists</a>
+                <a href="#Prices">Prices</a>
+                <a href="#About">About</a>
+                <a href="#FAQ">FAQ</a>
+                <a href="#Location">Location</a>
+            </div>
+
+            <div class="footer-consultation">
+                <h3>Begin Your Journey</h3>
+                <p>Your personalized aesthetic experience starts here.</p>
+
+                <button class="footer-book-btn" id="footerBookingBtn">
+                    Book a consultation →
+                </button>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 YŪGEN Aesthetic Clinic.</p>
+            <p>Concept website · Portfolio project</p>
+        </div>
+
+    </footer>
+
+    <dialog class="treatment-modal" id="treatmentModal">
+
+        <button class="modal-close" id="closeModal" aria-label="Close treatment">
+            &times;
+        </button>
+
+        <img id="modalImage" alt="">
+
+        <div class="modal-content">
+
+            <span class="section-label">
+                YŪGEN / TREATMENTS
+            </span>
+
+            <h2 id="modalTitle"></h2>
+
+            <p id="modalDescription"></p>
+
+            <button class="booking-btn" id="modalBookingBtn">
+                Book a consultation
+            </button>
+
+        </div>
+    </dialog>
+
+    <dialog class="treatment-modal" id="specialistModal">
+
+        <button class="modal-close" id="closeSpecialistModal" aria-label="Close profile">
+            &times;
+        </button>
+
+        <img id="specialistImage" alt="">
+
+        <div class="modal-content">
+
+            <span class="section-label">
+                YŪGEN / SPECIALISTS
+            </span>
+
+            <h2 id="specialistName"></h2>
+
+            <h3 id="specialistRole"></h3>
+
+            <p id="specialistBio"></p>
+
+            <button class="booking-btn" id="specialistBookingBtn">
+                Book a consultation
+            </button>
+
+        </div>
+    </dialog>
+
+    <dialog class="booking-modal" id="bookingModal">
+
+        <button class="modal-close" id="closeBooking" aria-label="Close booking">
+            &times;
+        </button>
+
+        <div class="booking-content">
+
+            <span class="section-label">
+                YŪGEN / CONSULTATION
+            </span>
+
+            <h2>Book your consultation.</h2>
+
+            <p class="booking-progress" id="bookingProgress">
+                STEP 01 / 04
+            </p>
+
+            <div id="bookingSteps"></div>
+
+            <div class="booking-navigation">
+                <button id="bookingBack">Back</button>
+                <button id="bookingNext">Continue →</button>
+            </div>
+
+        </div>
+
+    </dialog>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
